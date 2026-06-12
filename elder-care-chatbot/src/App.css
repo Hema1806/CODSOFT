@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 20px auto;
+}
+
+.title {
+  text-align: center;
+  color: white;
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #e8f1ff;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.quick-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.quick-buttons button {
+  background: white;
+  color: #1e3c72;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.quick-buttons button:hover {
+  transform: translateY(-2px);
+}
+
+.chat-box {
+  background: white;
+  height: 500px;
+  border-radius: 20px;
+  padding: 20px;
+  overflow-y: auto;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.bot {
+  background: #e3f2fd;
+  padding: 14px;
+  margin: 12px 0;
+  border-radius: 15px;
+  width: fit-content;
+  max-width: 70%;
+  color: #333;
+}
+
+.user {
+  background: #c8f7c5;
+  padding: 14px;
+  margin: 12px 0 12px auto;
+  border-radius: 15px;
+  width: fit-content;
+  max-width: 70%;
+  color: #333;
+}
+
+.input-area {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+input {
+  flex: 1;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  background: #2196f3;
+  color: white;
+  border: none;
+  padding: 14px 24px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #1976d2;
+}
+
+.footer {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 15px;
+}
